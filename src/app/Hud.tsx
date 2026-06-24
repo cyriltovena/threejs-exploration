@@ -3,6 +3,8 @@ import { useGameStore } from '../game/state/useGameStore';
 import { SEA_STATE_PROFILES } from '../game/systems/seaState';
 
 const toDegrees = (radians: number): number => ((radians * 180) / Math.PI + 360) % 360;
+
+// Maps a normalised day-cycle time [0, 1) to a human-readable period label.
 const dayPeriodLabel = (time: number): string => {
   const t = ((time % 1) + 1) % 1;
   if (t < 0.2) return 'Morning';
