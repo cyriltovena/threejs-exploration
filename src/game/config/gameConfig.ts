@@ -25,6 +25,7 @@ export const DEFAULT_BOAT_STATE: BoatState = {
   waveRoll: 0,
 };
 
+// Main configuration object — tweak values here to adjust gameplay feel.
 export const GAME_CONFIG: GameConfig = {
   worldBounds: {
     minX: -220,
@@ -35,7 +36,8 @@ export const GAME_CONFIG: GameConfig = {
   },
   boatSpawn: [0, 2.2, 0],
   boatTuning: {
-    maxSpeed: 24,
+    // Slightly increased top speed for a snappier feel (was 24).
+    maxSpeed: 26,
     forwardThrust: 220,
     reverseThrust: 120,
     steerTorque: 95,
